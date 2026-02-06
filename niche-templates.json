@@ -1,0 +1,239 @@
+{
+  "niches": {
+    "gaming": {
+      "id": "gaming",
+      "name": "Gaming & Esports",
+      "description": "Gaming peripherals, PC builds, esports, game reviews",
+      "tone_profile": {
+        "formality_level": 3,
+        "voice_type": "casual-enthusiast",
+        "personal_pronouns": "frequent",
+        "technical_depth": "intermediate",
+        "sentence_style": "short-punchy-mixed"
+      },
+      "content_structure": {
+        "table_of_contents": false,
+        "faq_recommended": false,
+        "comparison_tables": true,
+        "pros_cons_lists": true,
+        "video_embeds": true,
+        "custom_images": true,
+        "step_by_step": false
+      },
+      "monetization": {
+        "density_pillar": "medium",
+        "density_satellite": "high",
+        "cta_style": "button",
+        "placement": "after-each-section"
+      },
+      "schema_priority": ["Product", "Review", "Article"],
+      "must_avoid": [
+        "table_of_contents",
+        "academic_citations",
+        "overly_formal_language",
+        "corporate_jargon"
+      ],
+      "must_include": [
+        "specs_comparison_table",
+        "performance_metrics",
+        "real_world_testing_mentions",
+        "price_vs_value_analysis"
+      ],
+      "tone_examples": {
+        "good": [
+          "This keyboard absolutely slaps for competitive gaming.",
+          "After putting it through 200+ hours of Valorant, here's what I found.",
+          "Look, if you're on a budget, this thing punches way above its price point."
+        ],
+        "bad": [
+          "This peripheral device demonstrates superior ergonomic characteristics.",
+          "One must consider the multifaceted aspects of gaming equipment.",
+          "It is imperative to note the technical specifications herein."
+        ]
+      },
+      "word_count_targets": {
+        "pillar": {"min": 2800, "ideal": 3200, "max": 4000},
+        "satellite": {"min": 1600, "ideal": 1900, "max": 2500}
+      }
+    },
+    
+    "finance": {
+      "id": "finance",
+      "name": "Finance & Investing",
+      "description": "Personal finance, investing, credit cards, banking",
+      "tone_profile": {
+        "formality_level": 7,
+        "voice_type": "professional-accessible",
+        "personal_pronouns": "occasional",
+        "technical_depth": "intermediate-expert",
+        "sentence_style": "medium-structured"
+      },
+      "content_structure": {
+        "table_of_contents": true,
+        "faq_recommended": true,
+        "comparison_tables": true,
+        "pros_cons_lists": true,
+        "video_embeds": false,
+        "custom_images": true,
+        "step_by_step": true
+      },
+      "monetization": {
+        "density_pillar": "low",
+        "density_satellite": "medium",
+        "cta_style": "text-link",
+        "placement": "end-of-sections"
+      },
+      "schema_priority": ["Article", "FAQPage", "FinancialProduct"],
+      "must_avoid": [
+        "definitive_investment_advice",
+        "guarantees_of_returns",
+        "overpromising",
+        "casual_slang"
+      ],
+      "must_include": [
+        "risk_disclaimers",
+        "data_citations_with_sources",
+        "comparison_tables_with_fees",
+        "regulatory_context_when_relevant"
+      ],
+      "word_count_targets": {
+        "pillar": {"min": 3000, "ideal": 3500, "max": 5000},
+        "satellite": {"min": 1800, "ideal": 2200, "max": 3000}
+      }
+    },
+    
+    "health": {
+      "id": "health",
+      "name": "Health & Wellness",
+      "description": "Fitness, nutrition, mental health, wellness products",
+      "tone_profile": {
+        "formality_level": 6,
+        "voice_type": "empathetic-informative",
+        "personal_pronouns": "frequent",
+        "technical_depth": "beginner-intermediate",
+        "sentence_style": "medium-warm"
+      },
+      "content_structure": {
+        "table_of_contents": true,
+        "faq_recommended": true,
+        "comparison_tables": true,
+        "pros_cons_lists": true,
+        "video_embeds": true,
+        "custom_images": true,
+        "step_by_step": true
+      },
+      "monetization": {
+        "density_pillar": "low",
+        "density_satellite": "medium",
+        "cta_style": "soft-recommendation",
+        "placement": "contextual"
+      },
+      "schema_priority": ["Article", "MedicalWebPage", "HowTo"],
+      "must_avoid": [
+        "definitive_medical_claims",
+        "diagnosis_language",
+        "cure_promises",
+        "dismissing_medical_professionals"
+      ],
+      "must_include": [
+        "medical_disclaimer",
+        "evidence_based_citations",
+        "consult_doctor_reminders",
+        "safety_considerations"
+      ],
+      "word_count_targets": {
+        "pillar": {"min": 2500, "ideal": 3000, "max": 4500},
+        "satellite": {"min": 1500, "ideal": 1800, "max": 2500}
+      }
+    },
+    
+    "tech": {
+      "id": "tech",
+      "name": "Tech & Software",
+      "description": "Software reviews, SaaS, productivity tools, tech guides",
+      "tone_profile": {
+        "formality_level": 5,
+        "voice_type": "informative-helpful",
+        "personal_pronouns": "occasional",
+        "technical_depth": "intermediate-expert",
+        "sentence_style": "medium-clear"
+      },
+      "content_structure": {
+        "table_of_contents": true,
+        "faq_recommended": true,
+        "comparison_tables": true,
+        "pros_cons_lists": true,
+        "video_embeds": true,
+        "custom_images": true,
+        "step_by_step": true
+      },
+      "monetization": {
+        "density_pillar": "medium",
+        "density_satellite": "medium-high",
+        "cta_style": "button-and-text",
+        "placement": "strategic"
+      },
+      "schema_priority": ["SoftwareApplication", "HowTo", "Article"],
+      "must_avoid": [
+        "oversimplification_of_complex_features",
+        "ignoring_learning_curve",
+        "biased_comparisons"
+      ],
+      "must_include": [
+        "feature_comparison_tables",
+        "pricing_breakdown",
+        "use_case_examples",
+        "integration_compatibility"
+      ],
+      "word_count_targets": {
+        "pillar": {"min": 2800, "ideal": 3300, "max": 4500},
+        "satellite": {"min": 1600, "ideal": 2000, "max": 2800}
+      }
+    },
+    
+    "travel": {
+      "id": "travel",
+      "name": "Travel & Tourism",
+      "description": "Destination guides, travel tips, gear reviews, itineraries",
+      "tone_profile": {
+        "formality_level": 4,
+        "voice_type": "experiential-inspiring",
+        "personal_pronouns": "very-frequent",
+        "technical_depth": "beginner-intermediate",
+        "sentence_style": "varied-descriptive"
+      },
+      "content_structure": {
+        "table_of_contents": true,
+        "faq_recommended": true,
+        "comparison_tables": false,
+        "pros_cons_lists": true,
+        "video_embeds": true,
+        "custom_images": true,
+        "step_by_step": true
+      },
+      "monetization": {
+        "density_pillar": "medium",
+        "density_satellite": "high",
+        "cta_style": "text-and-button",
+        "placement": "contextual"
+      },
+      "schema_priority": ["TravelAction", "Place", "Article"],
+      "must_avoid": [
+        "generic_travel_advice",
+        "outdated_pricing",
+        "ignoring_safety_concerns",
+        "overly_romantic_descriptions"
+      ],
+      "must_include": [
+        "practical_logistics_costs_timing",
+        "insider_tips",
+        "seasonal_considerations",
+        "realistic_time_estimates"
+      ],
+      "word_count_targets": {
+        "pillar": {"min": 2500, "ideal": 3000, "max": 4000},
+        "satellite": {"min": 1400, "ideal": 1700, "max": 2300}
+      }
+    }
+  }
+}

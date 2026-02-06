@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Factory Pro - Professional SEO Content Planner</title>
+    <meta name="description" content="Multi-agent SEO content planning system with advanced prompt generation">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- ===================================================================
+         HEADER - Fixed Top Navigation
+         =================================================================== -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-brand">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="8" fill="url(#gradient)"/>
+                        <path d="M16 8L22 16L16 24M10 16H22" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32">
+                                <stop stop-color="#667eea"/>
+                                <stop offset="1" stop-color="#764ba2"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1 class="brand-title">Content Factory Pro</h1>
+                    <p class="brand-subtitle">Multi-Agent SEO System</p>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <button id="darkModeToggle" class="icon-btn" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"/>
+                    </svg>
+                    <svg class="moon-icon hidden" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Auto-save indicator -->
+        <div id="autoSaveIndicator" class="autosave-indicator hidden">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                <path d="M10.5 3.5L5.5 8.5L3.5 6.5"/>
+            </svg>
+            <span>Saved</span>
+        </div>
+    </header>
+
+    <!-- ===================================================================
+         MAIN CONTENT AREA
+         =================================================================== -->
+    <main class="main-content">
+        
+        <!-- Progress Stepper -->
+        <div class="stepper-container">
+            <div class="stepper">
+                <!-- Step 1 -->
+                <div class="step active" data-step="1">
+                    <div class="step-indicator">
+                        <span class="step-number">1</span>
+                        <svg class="step-check hidden" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 4L6 11L3 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-label">
+                        <div class="step-title">Project Setup</div>
+                        <div class="step-description">Define your content project</div>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step" data-step="2">
+                    <div class="step-indicator">
+                        <span class="step-number">2</span>
+                        <svg class="step-check hidden" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 4L6 11L3 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-label">
+                        <div class="step-title">SERP Analysis</div>
+                        <div class="step-description">Analyze top competitors</div>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="step" data-step="3">
+                    <div class="step-indicator">
+                        <span class="step-number">3</span>
+                        <svg class="step-check hidden" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 4L6 11L3 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-label">
+                        <div class="step-title">Content Sources</div>
+                        <div class="step-description">Clone expertise</div>
+                    </div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="step" data-step="4">
+                    <div class="step-indicator">
+                        <span class="step-number">4</span>
+                        <svg class="step-check hidden" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 4L6 11L3 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-label">
+                        <div class="step-title">Configuration</div>
+                        <div class="step-description">Article settings</div>
+                    </div>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="step" data-step="5">
+                    <div class="step-indicator">
+                        <span class="step-number">5</span>
+                        <svg class="step-check hidden" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 4L6 11L3 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="step-label">
+                        <div class="step-title">Review & Generate</div>
+                        <div class="step-description">Get your prompt</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wizard Content Container -->
+        <div class="wizard-container">
+            
+            <!-- ============================================================
+                 STEP 1: PROJECT SETUP
+                 ============================================================ -->
+            <div id="step1" class="wizard-step active">
+                <div class="step-content">
+                    
+                    <div class="step-header">
+                        <h2 class="step-heading">Project Setup</h2>
+                        <p class="step-intro">Let's start by defining your content project and target audience.</p>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="form-group">
+                            <label for="projectName" class="form-label">
+                                Project Name
+                                <span class="required">*</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="projectName" 
+                                class="form-input"
+                                placeholder="e.g., Gaming Keyboards Authority Hub"
+                                required
+                            >
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Give your project a descriptive name for easy reference
+                            </p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nicheSelect" class="form-label">
+                                Select Niche
+                                <span class="required">*</span>
+                            </label>
+                            <select id="nicheSelect" class="form-select" required>
+                                <option value="">Choose a niche...</option>
+                                <option value="gaming">🎮 Gaming</option>
+                                <option value="finance">💰 Finance & Investing</option>
+                                <option value="health">🏥 Health & Wellness</option>
+                                <option value="tech">💻 Tech & Software</option>
+                                <option value="travel">✈️ Travel</option>
+                                <option value="custom">✨ Custom Niche</option>
+                            </select>
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Pre-configured niches include optimized templates
+                            </p>
+                        </div>
+
+                        <div id="customNicheSection" class="form-group hidden">
+                            <label for="customNicheName" class="form-label">
+                                Custom Niche Name
+                                <span class="required">*</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="customNicheName" 
+                                class="form-input"
+                                placeholder="e.g., Cryptocurrency Trading"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="focusKeyword" class="form-label">
+                                Focus Keyword
+                                <span class="required">*</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="focusKeyword" 
+                                class="form-input"
+                                placeholder="e.g., best mechanical keyboard for gaming"
+                                required
+                            >
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Primary SEO keyword this article will target
+                            </p>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                Target Audience
+                                <span class="required">*</span>
+                            </label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="audienceBeginner" value="beginner" class="form-checkbox">
+                                    <span class="checkbox-text">
+                                        <strong>Beginner</strong>
+                                        <span class="checkbox-description">No prior knowledge needed</span>
+                                    </span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="audienceIntermediate" value="intermediate" class="form-checkbox">
+                                    <span class="checkbox-text">
+                                        <strong>Intermediate</strong>
+                                        <span class="checkbox-description">Some experience required</span>
+                                    </span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="audienceExpert" value="expert" class="form-checkbox">
+                                    <span class="checkbox-text">
+                                        <strong>Expert</strong>
+                                        <span class="checkbox-description">Advanced knowledge</span>
+                                    </span>
+                                </label>
+                            </div>
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Select one or more (determines technical depth)
+                            </p>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                Business Type
+                                <span class="required">*</span>
+                            </label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="businessType" value="B2C" class="form-radio" checked>
+                                    <span class="radio-text">
+                                        <strong>B2C</strong>
+                                        <span class="radio-description">Consumer-facing content</span>
+                                    </span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="businessType" value="B2B" class="form-radio">
+                                    <span class="radio-text">
+                                        <strong>B2B</strong>
+                                        <span class="radio-description">Business-facing content</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-actions">
+                        <div style="display: flex; gap: var(--space-md);">
+                            <button type="button" class="btn-secondary" id="saveToBrowserStep1">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M13 13H3V3h7l3 3v7z" stroke-width="1.5"/>
+                                    <path d="M10 3v3h3M5 9h6M5 11h4" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                                Save to Browser
+                            </button>
+                            <button type="button" class="btn-secondary" id="saveToFileStep1">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M8 11V3M8 11l3-3M8 11L5 8M3 13h10" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                                Save to File
+                            </button>
+                            <button type="button" class="btn-secondary" id="loadProjectBtn">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M8 12V4M8 4L5 7M8 4L11 7" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                                Load Project
+                            </button>
+                        </div>
+                        <!-- Hidden file input for loading projects in Step 1 -->
+                        <input type="file" id="loadFromFileInput" accept=".json" style="display: none;">
+                        <button type="button" class="btn-primary" id="step1Next">
+                            Next: SERP Analysis
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M6 12L10 8L6 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ============================================================
+                 STEP 2: SERP ANALYSIS
+                 ============================================================ -->
+            <div id="step2" class="wizard-step">
+                <div class="step-content">
+                    
+                    <div class="step-header">
+                        <h2 class="step-heading">SERP Analysis</h2>
+                        <p class="step-intro">Analyze your top 5 competitors to understand what works in your niche.</p>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="form-group">
+                            <label for="competitorUrls" class="form-label">
+                                Top 5 Competitor URLs
+                                <span class="required">*</span>
+                            </label>
+                            <textarea 
+                                id="competitorUrls" 
+                                class="form-textarea"
+                                rows="7"
+                                placeholder="Paste 5 URLs (one per line):
+https://example1.com/article
+https://example2.com/article
+https://example3.com/article
+https://example4.com/article
+https://example5.com/article"
+                                required
+                            ></textarea>
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                URLs currently ranking positions #1-5 for your keyword
+                            </p>
+                        </div>
+
+                        <button type="button" class="btn-generate" id="generateSerpPrompt">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor">
+                                <rect x="3" y="3" width="12" height="12" rx="2" stroke-width="1.5"/>
+                                <path d="M3 7h12M7 3v12" stroke-width="1.5"/>
+                            </svg>
+                            Generate SERP Analysis Prompt
+                        </button>
+
+                        <!-- Prompt Output -->
+                        <div id="serpPromptOutput" class="prompt-output hidden">
+                            <div class="prompt-header">
+                                <div class="prompt-title">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M13 4L6 11L3 8"/>
+                                    </svg>
+                                    Prompt Ready
+                                </div>
+                                <button type="button" class="btn-copy" id="copySerpPrompt">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <rect x="5" y="5" width="9" height="9" rx="1" stroke-width="1.5"/>
+                                        <path d="M11 5V3a1 1 0 00-1-1H3a1 1 0 00-1 1v7a1 1 0 001 1h2" stroke-width="1.5"/>
+                                    </svg>
+                                    Copy
+                                </button>
+                            </div>
+                            <p class="prompt-instructions">
+                                Copy this prompt and run it in Claude or ChatGPT. Then paste the response below.
+                            </p>
+                            <textarea id="serpPromptText" class="prompt-textarea" readonly></textarea>
+                        </div>
+
+                        <!-- Response Input -->
+                        <div id="serpResponseSection" class="form-group hidden">
+                            <label for="serpResponse" class="form-label">
+                                LLM Response (JSON)
+                                <span class="required">*</span>
+                            </label>
+                            <textarea 
+                                id="serpResponse" 
+                                class="form-textarea code"
+                                rows="12"
+                                placeholder='Paste the JSON response from your LLM here'
+                            ></textarea>
+                            <button type="button" class="btn-validate" id="validateSerpJson">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M13 4L6 11L3 8" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Validate JSON
+                            </button>
+                            <div id="jsonValidationResult" class="validation-result hidden"></div>
+                        </div>
+
+                        <!-- Dashboard -->
+                        <div id="serpDashboard" class="dashboard hidden">
+                            <h3 class="dashboard-title">Analysis Results</h3>
+                            <div id="serpDashboardContent"></div>
+                        </div>
+                    </div>
+
+                    <div class="step-actions">
+                        <button type="button" class="btn-secondary" id="step2Back">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M10 12L6 8L10 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Back
+                        </button>
+                        <button type="button" class="btn-primary" id="step2Next" disabled>
+                            Next: Content Sources
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M6 12L10 8L6 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ============================================================
+                 STEP 3: CONTENT SOURCES
+                 ============================================================ -->
+            <div id="step3" class="wizard-step">
+                <div class="step-content">
+                    
+                    <div class="step-header">
+                        <h2 class="step-heading">Content Sources</h2>
+                        <p class="step-intro">Clone expertise from videos, forums, and articles to create authentic content. This step is optional but highly recommended.</p>
+                    </div>
+
+                    <div class="alert-info">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                        </svg>
+                        <p><strong>Pro Tip:</strong> Adding expert sources significantly improves content authenticity and uniqueness. Use 2-3 video transcripts + 3-5 forum threads for best results.</p>
+                    </div>
+
+                    <div class="form-section">
+                        
+                        <!-- Video Transcripts -->
+                        <div class="form-group">
+                            <label class="form-label">Video Transcripts</label>
+                            <p class="form-hint" style="margin-bottom: var(--space-md);">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                YouTube, podcasts, webinars. Get transcripts: YouTube → "..." → Show transcript → Copy all
+                            </p>
+                            <div id="videoTranscriptsContainer">
+                                <textarea class="form-textarea video-transcript" rows="5" placeholder="Paste YouTube transcript or video content here..."></textarea>
+                            </div>
+                            <button type="button" class="btn-add" id="addVideoTranscript">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M8 3v10M3 8h10" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Add Another Video
+                            </button>
+                        </div>
+
+                        <!-- Forum Discussions -->
+                        <div class="form-group">
+                            <label class="form-label">Forum Discussions</label>
+                            <p class="form-hint" style="margin-bottom: var(--space-md);">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Reddit threads, Discord conversations, niche forums. Include original post + top replies
+                            </p>
+                            <div id="forumThreadsContainer">
+                                <textarea class="form-textarea forum-thread" rows="5" placeholder="Paste Reddit thread, Discord conversation, or forum discussion here..."></textarea>
+                            </div>
+                            <button type="button" class="btn-add" id="addForumThread">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M8 3v10M3 8h10" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Add Another Forum
+                            </button>
+                        </div>
+
+                        <!-- Reference URLs -->
+                        <div class="form-group">
+                            <label for="referenceUrls" class="form-label">Reference Article URLs</label>
+                            <textarea 
+                                id="referenceUrls" 
+                                class="form-textarea"
+                                rows="4"
+                                placeholder="Paste URLs (one per line):
+https://example.com/reference-article-1
+https://example.com/reference-article-2"
+                            ></textarea>
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                High-quality articles to analyze for style and insights
+                            </p>
+                        </div>
+
+                        <!-- Cloning Mode -->
+                        <div class="form-group">
+                            <label class="form-label">Cloning Mode</label>
+                            <div class="cloning-modes">
+                                <label class="mode-card">
+                                    <input type="radio" name="cloningMode" value="ethical" class="mode-radio" checked>
+                                    <div class="mode-content">
+                                        <div class="mode-header">
+                                            <span class="mode-badge ethical">Recommended</span>
+                                            <strong>Éthique</strong>
+                                        </div>
+                                        <p class="mode-description">Extract insights with attribution. Safe for all content. (85% recommended)</p>
+                                    </div>
+                                </label>
+                                <label class="mode-card">
+                                    <input type="radio" name="cloningMode" value="hybrid" class="mode-radio">
+                                    <div class="mode-content">
+                                        <div class="mode-header">
+                                            <strong>Hybride</strong>
+                                        </div>
+                                        <p class="mode-description">Generalized insights without direct attribution. (10%)</p>
+                                    </div>
+                                </label>
+                                <label class="mode-card warning">
+                                    <input type="radio" name="cloningMode" value="aggressive" class="mode-radio">
+                                    <div class="mode-content">
+                                        <div class="mode-header">
+                                            <span class="mode-badge warning">⚠️ Testing Only</span>
+                                            <strong>Agressive Light</strong>
+                                        </div>
+                                        <p class="mode-description">Full appropriation. Educational/micro-niche testing only. (5%)</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Aggressive Warning -->
+                        <div id="aggressiveWarning" class="alert-warning hidden">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                            </svg>
+                            <div>
+                                <p><strong>⚠️ WARNING: Educational Testing Only</strong></p>
+                                <div class="warning-checklist">
+                                    <label>
+                                        <input type="checkbox" class="aggressive-check">
+                                        <span>I understand this is for micro-niche testing only</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" class="aggressive-check">
+                                        <span>I will not use this on my primary brand domain</span>
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" class="aggressive-check">
+                                        <span>I accept full legal and ethical responsibility</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Generate Button -->
+                        <button type="button" class="btn-generate" id="generateContentPrompt">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor">
+                                <rect x="3" y="3" width="12" height="12" rx="2" stroke-width="1.5"/>
+                                <path d="M3 7h12M7 3v12" stroke-width="1.5"/>
+                            </svg>
+                            Generate Content Processing Prompt
+                        </button>
+
+                        <!-- Prompt Output -->
+                        <div id="contentPromptOutput" class="prompt-output hidden">
+                            <div class="prompt-header">
+                                <div class="prompt-title">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M13 4L6 11L3 8"/>
+                                    </svg>
+                                    Prompt Ready
+                                </div>
+                                <button type="button" class="btn-copy" id="copyContentPrompt">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <rect x="5" y="5" width="9" height="9" rx="1" stroke-width="1.5"/>
+                                        <path d="M11 5V3a1 1 0 00-1-1H3a1 1 0 00-1 1v7a1 1 0 001 1h2" stroke-width="1.5"/>
+                                    </svg>
+                                    Copy
+                                </button>
+                            </div>
+                            <p class="prompt-instructions">
+                                Copy and run in your LLM. Paste the response below.
+                            </p>
+                            <textarea id="contentPromptText" class="prompt-textarea" readonly></textarea>
+                        </div>
+
+                        <!-- Response Input -->
+                        <div id="contentResponseSection" class="form-group hidden">
+                            <label for="contentResponse" class="form-label">Processed Insights (Paste LLM Response)</label>
+                            <textarea 
+                                id="contentResponse" 
+                                class="form-textarea code"
+                                rows="10"
+                                placeholder='Paste the JSON response here'
+                            ></textarea>
+                            <button type="button" class="btn-validate" id="validateContentJson">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M13 4L6 11L3 8" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Validate JSON
+                            </button>
+                            <div id="contentValidationResult" class="validation-result hidden"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="step-actions">
+                        <button type="button" class="btn-secondary" id="step3Back">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M10 12L6 8L10 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Back
+                        </button>
+                        <div style="display: flex; gap: var(--space-md);">
+                            <button type="button" class="btn-secondary" id="step3Skip">
+                                Skip This Step
+                            </button>
+                            <button type="button" class="btn-primary" id="step3Next">
+                                Next: Configuration
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M6 12L10 8L6 4" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ============================================================
+                 STEP 4: CONFIGURATION
+                 ============================================================ -->
+            <div id="step4" class="wizard-step">
+                <div class="step-content">
+                    
+                    <div class="step-header">
+                        <h2 class="step-heading">Article Configuration</h2>
+                        <p class="step-intro">Configure your article settings, tone, and monetization strategy.</p>
+                    </div>
+
+                    <div class="form-section">
+                        
+                        <!-- Article Type -->
+                        <div class="form-group">
+                            <label class="form-label">Article Type <span class="required">*</span></label>
+                            <div class="article-types">
+                                <label class="type-card active">
+                                    <input type="radio" name="articleType" value="pillar" class="type-radio" checked>
+                                    <div class="type-content">
+                                        <div class="type-icon">📚</div>
+                                        <strong>Pillar Article</strong>
+                                        <span class="type-meta">2500-3500 words</span>
+                                        <p class="type-description">Comprehensive hub article. Authority builder with extensive coverage.</p>
+                                    </div>
+                                </label>
+                                <label class="type-card">
+                                    <input type="radio" name="articleType" value="satellite" class="type-radio">
+                                    <div class="type-content">
+                                        <div class="type-icon">🎯</div>
+                                        <strong>Satellite Article</strong>
+                                        <span class="type-meta">1500-2000 words</span>
+                                        <p class="type-description">Focused support article. Conversion-optimized for specific queries.</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Tone -->
+                        <div class="form-group">
+                            <div class="label-with-action">
+                                <label class="form-label">Tone <span class="required">*</span></label>
+                                <button type="button" class="btn-link" id="generateTonePrompt">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor">
+                                        <rect x="2" y="2" width="10" height="10" rx="1.5" stroke-width="1.5"/>
+                                        <path d="M2 5.5h10M5.5 2v10" stroke-width="1.5"/>
+                                    </svg>
+                                    Generate via LLM
+                                </button>
+                            </div>
+                            <select id="toneSelect" class="form-select">
+                                <option value="">Choose tone or use LLM analysis...</option>
+                                <option value="casual">Casual (friendly, conversational)</option>
+                                <option value="professional">Professional (business-like, credible)</option>
+                                <option value="technical">Technical (detailed, expert-level)</option>
+                                <option value="storytelling">Storytelling (narrative, engaging)</option>
+                                <option value="custom">Custom (manual input)</option>
+                            </select>
+                            
+                            <div id="customToneSection" class="form-group hidden" style="margin-top: var(--space-md);">
+                                <input type="text" id="customTone" class="form-input" placeholder="e.g., Casual-Expert, Enthusiast-Reviewer">
+                            </div>
+
+                            <div id="tonePromptOutput" class="prompt-output hidden" style="margin-top: var(--space-md);">
+                                <div class="prompt-header">
+                                    <div class="prompt-title">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                            <path d="M13 4L6 11L3 8"/>
+                                        </svg>
+                                        Tone Analysis Prompt Ready
+                                    </div>
+                                    <button type="button" class="btn-copy" id="copyTonePrompt">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                            <rect x="5" y="5" width="9" height="9" rx="1" stroke-width="1.5"/>
+                                            <path d="M11 5V3a1 1 0 00-1-1H3a1 1 0 00-1 1v7a1 1 0 001 1h2" stroke-width="1.5"/>
+                                        </svg>
+                                        Copy
+                                    </button>
+                                </div>
+                                <textarea id="tonePromptText" class="prompt-textarea" readonly style="height: 150px;"></textarea>
+                                <div style="margin-top: var(--space-md);">
+                                    <label class="form-label" style="font-size: 0.8125rem;">Paste LLM Recommendation:</label>
+                                    <input type="text" id="toneResponse" class="form-input" placeholder='e.g., "Casual-Expert"'>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Monetization -->
+                        <div class="form-group">
+                            <label class="form-label">Monetization Density <span class="required">*</span></label>
+                            <div class="monetization-options">
+                                <label class="monetization-card">
+                                    <input type="radio" name="monetization" value="low" class="monetization-radio">
+                                    <div class="monetization-content">
+                                        <strong>Low (10%)</strong>
+                                        <p>Authority focus, light mentions</p>
+                                    </div>
+                                </label>
+                                <label class="monetization-card active">
+                                    <input type="radio" name="monetization" value="medium" class="monetization-radio" checked>
+                                    <div class="monetization-content">
+                                        <strong>Medium (20%)</strong>
+                                        <p>Balanced approach</p>
+                                    </div>
+                                </label>
+                                <label class="monetization-card">
+                                    <input type="radio" name="monetization" value="high" class="monetization-radio">
+                                    <div class="monetization-content">
+                                        <strong>High (30%)</strong>
+                                        <p>Conversion-focused</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Affiliate Products -->
+                        <div class="form-group">
+                            <label for="affiliateProducts" class="form-label">Products to Mention (Affiliate)</label>
+                            <textarea 
+                                id="affiliateProducts" 
+                                class="form-textarea"
+                                rows="3"
+                                placeholder="Comma-separated list:
+Keychron Q1, Razer BlackWidow V3, Logitech G915"
+                            ></textarea>
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Specific products to feature with affiliate links
+                            </p>
+                        </div>
+
+                        <!-- Internal Links -->
+                        <div class="form-group">
+                            <div class="label-with-action">
+                                <label class="form-label">Internal Links to Include</label>
+                                <button type="button" class="btn-link" id="generateLinkingPrompt">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor">
+                                        <rect x="2" y="2" width="10" height="10" rx="1.5" stroke-width="1.5"/>
+                                        <path d="M2 5.5h10M5.5 2v10" stroke-width="1.5"/>
+                                    </svg>
+                                    Generate via LLM
+                                </button>
+                            </div>
+                            
+                            <div id="internalLinksContainer" class="links-container">
+                                <div class="link-row">
+                                    <input type="text" class="form-input link-anchor" placeholder="Anchor text (e.g., keyboard guide)">
+                                    <input type="text" class="form-input link-url" placeholder="URL (e.g., /complete-guide)">
+                                </div>
+                            </div>
+                            <button type="button" class="btn-add" id="addInternalLink">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                    <path d="M8 3v10M3 8h10" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Add Another Link
+                            </button>
+
+                            <div id="linkingPromptOutput" class="prompt-output hidden" style="margin-top: var(--space-md);">
+                                <div class="prompt-header">
+                                    <div class="prompt-title">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                            <path d="M13 4L6 11L3 8"/>
+                                        </svg>
+                                        Internal Linking Prompt Ready
+                                    </div>
+                                    <button type="button" class="btn-copy" id="copyLinkingPrompt">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                            <rect x="5" y="5" width="9" height="9" rx="1" stroke-width="1.5"/>
+                                            <path d="M11 5V3a1 1 0 00-1-1H3a1 1 0 00-1 1v7a1 1 0 001 1h2" stroke-width="1.5"/>
+                                        </svg>
+                                        Copy
+                                    </button>
+                                </div>
+                                <textarea id="linkingPromptText" class="prompt-textarea" readonly style="height: 150px;"></textarea>
+                                <div style="margin-top: var(--space-md);">
+                                    <label class="form-label" style="font-size: 0.8125rem;">Paste LLM Suggestions:</label>
+                                    <textarea id="linkingResponse" class="form-textarea" rows="4" placeholder='Paste linking strategy here...'></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Secondary Keywords -->
+                        <div class="form-group">
+                            <label for="secondaryKeywords" class="form-label">Secondary Keywords</label>
+                            <input 
+                                type="text" 
+                                id="secondaryKeywords" 
+                                class="form-input"
+                                placeholder="mechanical keyboard switches, gaming keyboard features, tactile vs linear"
+                            >
+                            <p class="form-hint">
+                                <svg class="hint-icon" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+                                    <path d="M7 0a7 7 0 100 14A7 7 0 007 0zm0 11a1 1 0 110-2 1 1 0 010 2zm1-3.5a1 1 0 01-2 0v-3a1 1 0 012 0v3z"/>
+                                </svg>
+                                Comma-separated related keywords to include
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="step-actions">
+                        <button type="button" class="btn-secondary" id="step4Back">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M10 12L6 8L10 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Back
+                        </button>
+                        <button type="button" class="btn-primary" id="step4Next">
+                            Next: Review & Generate
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M6 12L10 8L6 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ============================================================
+                 STEP 5: REVIEW & GENERATE
+                 ============================================================ -->
+            <div id="step5" class="wizard-step">
+                <div class="step-content">
+                    
+                    <div class="step-header">
+                        <h2 class="step-heading">Review & Generate</h2>
+                        <p class="step-intro">Review your project summary and generate the final article prompt.</p>
+                    </div>
+
+                    <div class="form-section">
+                        
+                        <!-- Project Summary -->
+                        <div class="summary-card">
+                            <h3 class="summary-title">📊 Project Summary</h3>
+                            <div id="projectSummary" class="summary-grid"></div>
+                        </div>
+
+                        <!-- Data Status -->
+                        <div class="summary-card">
+                            <h3 class="summary-title">✅ Data Aggregation Status</h3>
+                            <div id="dataStatus" class="status-list"></div>
+                        </div>
+
+                        <!-- Final Prompt -->
+                        <div class="final-prompt-card">
+                            <div class="final-prompt-header">
+                                <div>
+                                    <h3 class="summary-title">📋 Final Article Generation Prompt</h3>
+                                    <p class="final-prompt-meta">Complete prompt with all aggregated data • Token count: <span id="tokenCount">~0</span></p>
+                                </div>
+                                <div class="final-prompt-actions">
+                                    <button type="button" class="btn-copy" id="copyFinalPrompt">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                            <rect x="5" y="5" width="9" height="9" rx="1" stroke-width="1.5"/>
+                                            <path d="M11 5V3a1 1 0 00-1-1H3a1 1 0 00-1 1v7a1 1 0 001 1h2" stroke-width="1.5"/>
+                                        </svg>
+                                        Copy
+                                    </button>
+                                    <button type="button" class="btn-secondary" id="downloadPrompt">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                            <path d="M8 11V3M8 11l3-3M8 11L5 8M3 13h10" stroke-width="1.5" stroke-linecap="round"/>
+                                        </svg>
+                                        Download
+                                    </button>
+                                </div>
+                            </div>
+                            <textarea id="finalPromptText" class="final-prompt-textarea" readonly></textarea>
+                        </div>
+
+                        <!-- Save Options -->
+                        <div class="summary-card">
+                            <h3 class="summary-title">💾 Save & Export Project</h3>
+                            <p style="color: var(--color-text-secondary); margin-bottom: var(--space-lg);">
+                                Save your complete project data for future use or backup.
+                            </p>
+                            <div class="save-actions">
+                                <button type="button" class="btn-primary" id="saveToFileBtn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <path d="M8 11V3M8 11l3-3M8 11L5 8M3 13h10" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                    Save to File (Choose Location)
+                                </button>
+                                <button type="button" class="btn-secondary" id="saveProjectJson">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <path d="M13 13H3V3h7l3 3v7z" stroke-width="1.5"/>
+                                        <path d="M10 3v3h3M5 9h6M5 11h4" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                    Save to Browser (Quick Save)
+                                </button>
+                                <button type="button" class="btn-secondary" id="exportProjectCsv">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <rect x="3" y="3" width="10" height="10" rx="1" stroke-width="1.5"/>
+                                        <path d="M3 6h10M3 9h10" stroke-width="1.5"/>
+                                    </svg>
+                                    Export CSV
+                                </button>
+                            </div>
+                            
+                            <div style="margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-border);">
+                                <h4 style="font-weight: 600; margin-bottom: var(--space-md);">📂 Load from File</h4>
+                                <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-bottom: var(--space-md);">
+                                    Import a previously saved project file.
+                                </p>
+                                <button type="button" class="btn-secondary" id="loadFromFileBtn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <path d="M8 3v8M8 3L5 6M8 3l3 3M3 13h10" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                    Load from File
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="step-actions">
+                        <button type="button" class="btn-secondary" id="step5Back">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M10 12L6 8L10 4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Back
+                        </button>
+                        <button type="button" class="btn-primary" id="startNewProject">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                <path d="M12 4L8 8M8 8L4 4M8 8V13" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Start New Project
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Modal Container -->
+    <div id="modalContainer"></div>
+
+    <script src="prompt-templates.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
